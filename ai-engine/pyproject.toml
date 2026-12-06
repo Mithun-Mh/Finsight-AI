@@ -5,6 +5,9 @@ description = "Internal FinSight AI orchestration package"
 requires-python = ">=3.12,<3.14"
 dependencies = []
 
+[dependency-groups]
+dev = ["pytest>=8.3,<10"]
+
 [build-system]
 requires = ["hatchling>=1.27,<2"]
 build-backend = "hatchling.build"
