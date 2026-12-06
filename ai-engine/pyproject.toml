@@ -1,0 +1,10 @@
+[project]
+name = "finsight-ai-engine"
+version = "0.1.0"
+description = "Internal FinSight AI orchestration package"
+requires-python = ">=3.12,<3.14"
+dependencies = []
+
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
